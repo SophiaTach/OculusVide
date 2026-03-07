@@ -6,17 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D12C76032F4CD93D00DFBEA6 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C75FF2F4CD93D00DFBEA6 /* MainView.swift */; };
+		D12C76042F4CD93D00DFBEA6 /* OculusVideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C76002F4CD93D00DFBEA6 /* OculusVideApp.swift */; };
+		D12C76062F4CDC2300DFBEA6 /* OculusVide.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = D12C76052F4CDC2300DFBEA6 /* OculusVide.mlmodel */; };
+		D12C76092F4CDC7E00DFBEA6 /* CameraDetectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C76082F4CDC7B00DFBEA6 /* CameraDetectionView.swift */; };
+		D12C760B2F4CDC9200DFBEA6 /* DetectionOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C760A2F4CDC9000DFBEA6 /* DetectionOverlayView.swift */; };
+		D12C760E2F4CDCF900DFBEA6 /* CameraViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C760D2F4CDCF700DFBEA6 /* CameraViewModel.swift */; };
+		D12C76122F4CDD6900DFBEA6 /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C76112F4CDD6700DFBEA6 /* CameraService.swift */; };
+		D12C76142F4CE64300DFBEA6 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C76132F4CE64100DFBEA6 /* CameraPreviewView.swift */; };
+		D1C71CAB2F4F4DDA000FC991 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = D1C71CAA2F4F4DD1000FC991 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		D12C75F02F4CD92D00DFBEA6 /* OculusVide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OculusVide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D12C75FF2F4CD93D00DFBEA6 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		D12C76002F4CD93D00DFBEA6 /* OculusVideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OculusVideApp.swift; sourceTree = "<group>"; };
+		D12C76052F4CDC2300DFBEA6 /* OculusVide.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = OculusVide.mlmodel; sourceTree = "<group>"; };
+		D12C76082F4CDC7B00DFBEA6 /* CameraDetectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraDetectionView.swift; sourceTree = "<group>"; };
+		D12C760A2F4CDC9000DFBEA6 /* DetectionOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionOverlayView.swift; sourceTree = "<group>"; };
+		D12C760D2F4CDCF700DFBEA6 /* CameraViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraViewModel.swift; sourceTree = "<group>"; };
+		D12C76112F4CDD6700DFBEA6 /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		D12C76132F4CE64100DFBEA6 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		D1C71CAA2F4F4DD1000FC991 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		D12C75F22F4CD92D00DFBEA6 /* OculusVide */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = OculusVide;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		D12C75ED2F4CD92D00DFBEA6 /* Frameworks */ = {
@@ -32,7 +45,7 @@
 		D12C75E72F4CD92D00DFBEA6 = {
 			isa = PBXGroup;
 			children = (
-				D12C75F22F4CD92D00DFBEA6 /* OculusVide */,
+				D12C76012F4CD93D00DFBEA6 /* OculusVide */,
 				D12C75F12F4CD92D00DFBEA6 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +56,54 @@
 				D12C75F02F4CD92D00DFBEA6 /* OculusVide.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		D12C76012F4CD93D00DFBEA6 /* OculusVide */ = {
+			isa = PBXGroup;
+			children = (
+				D1C71CAA2F4F4DD1000FC991 /* README.md */,
+				D12C76002F4CD93D00DFBEA6 /* OculusVideApp.swift */,
+				D12C76072F4CDC5C00DFBEA6 /* Views */,
+				D12C760C2F4CDCDC00DFBEA6 /* ViewModels */,
+				D12C76102F4CDD5300DFBEA6 /* Services */,
+				D12C760F2F4CDD1700DFBEA6 /*  Models */,
+			);
+			path = OculusVide;
+			sourceTree = "<group>";
+		};
+		D12C76072F4CDC5C00DFBEA6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D12C75FF2F4CD93D00DFBEA6 /* MainView.swift */,
+				D12C76082F4CDC7B00DFBEA6 /* CameraDetectionView.swift */,
+				D12C760A2F4CDC9000DFBEA6 /* DetectionOverlayView.swift */,
+				D12C76132F4CE64100DFBEA6 /* CameraPreviewView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D12C760C2F4CDCDC00DFBEA6 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D12C760D2F4CDCF700DFBEA6 /* CameraViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D12C760F2F4CDD1700DFBEA6 /*  Models */ = {
+			isa = PBXGroup;
+			children = (
+				D12C76052F4CDC2300DFBEA6 /* OculusVide.mlmodel */,
+			);
+			path = " Models";
+			sourceTree = "<group>";
+		};
+		D12C76102F4CDD5300DFBEA6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D12C76112F4CDD6700DFBEA6 /* CameraService.swift */,
+			);
+			path = Services;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +120,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				D12C75F22F4CD92D00DFBEA6 /* OculusVide */,
 			);
 			name = OculusVide;
 			packageProductDependencies = (
@@ -109,6 +167,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D1C71CAB2F4F4DDA000FC991 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +178,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D12C76142F4CE64300DFBEA6 /* CameraPreviewView.swift in Sources */,
+				D12C76032F4CD93D00DFBEA6 /* MainView.swift in Sources */,
+				D12C76062F4CDC2300DFBEA6 /* OculusVide.mlmodel in Sources */,
+				D12C76042F4CD93D00DFBEA6 /* OculusVideApp.swift in Sources */,
+				D12C76092F4CDC7E00DFBEA6 /* CameraDetectionView.swift in Sources */,
+				D12C760B2F4CDC9200DFBEA6 /* DetectionOverlayView.swift in Sources */,
+				D12C760E2F4CDCF900DFBEA6 /* CameraViewModel.swift in Sources */,
+				D12C76122F4CDD6900DFBEA6 /* CameraService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +323,10 @@
 				DEVELOPMENT_TEAM = D47V9BC3Z6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Нужен доступ к камере для поиска очков";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +359,10 @@
 				DEVELOPMENT_TEAM = D47V9BC3Z6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Нужен доступ к камере для поиска очков";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
